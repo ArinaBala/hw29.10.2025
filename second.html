@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Second task </title>
+<style>
+  body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 900px;
+  }
+
+  .menu {
+    background-color: #444;
+    width: 400px;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .menu-item:hover {
+    background-color: #333; 
+  }
+
+  .menu-item img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .menu-item span {
+    font-size: 14px;
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+
+  <div class="menu">
+    <div class="menu-item">
+      <img src="edit.png" alt="Edit">
+      <span>Edit</span>
+    </div>
+    <div class="menu-item">
+      <img src="favorites.png" alt="Favorites">
+      <span>Favorites</span>
+    </div>
+    <div class="menu-item">
+      <img src="history.png" alt="History">
+      <span>History</span>
+    </div>
+    <div class="menu-item">
+      <img src="security.png" alt="Security">
+      <span>Security</span>
+    </div>
+    <div class="menu-item">
+      <img src="settings.png" alt="Settings">
+      <span>Settings</span>
+    </div>
+  </div>
+
+</body>
+</html>
